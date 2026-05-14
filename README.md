@@ -135,70 +135,6 @@ Pandas • NumPy • Scikit-Learn • Matplotlib
 
 ---
 
-### 🌦️ Weather Prediction Website
-
-A responsive weather forecasting web application built using Node.js and the OpenWeatherMap API to provide live weather updates and forecasts.
-
-⚙ Tech Stack
-Node.js • OpenWeatherMap API • HTML • CSS • JavaScript
-
-✨ Features
-🔹 Live weather forecasting and updates
-🔹 API integration using OpenWeatherMap
-🔹 Responsive mobile-first user interface
-🔹 Dynamic weather data rendering
-🔹 Clean and interactive UI design
-
----
-
-### ✅ To-Do List App
-
-A cross-platform task management application developed using Flutter for efficient task organization and productivity management.
-
-⚙ Tech Stack
-Flutter • Dart
-
-✨ Features
-🔹 Task creation and management
-🔹 Task categorization support
-🔹 Reminder functionality
-🔹 Persistent local storage integration
-🔹 Responsive cross-platform design
-
----
-
-### 🧮 Calculator App
-
-A modern calculator application built using Flutter with smooth animations and accurate mathematical operations following BODMAS rules.
-
-⚙ Tech Stack
-Flutter • Dart
-
-✨ Features
-🔹 Accurate BODMAS-based calculations
-🔹 Modern responsive UI
-🔹 Input validation handling
-🔹 Smooth animations and transitions
-🔹 User-friendly interface
-
----
-
-### 🖼️ Automatic Image Gallery
-
-A responsive automatic image gallery website designed to provide smooth slideshow transitions and adaptive layouts.
-
-⚙ Tech Stack
-HTML • CSS • JavaScript
-
-✨ Features
-🔹 Automatic image slideshow transitions
-🔹 Responsive adaptive layout
-🔹 Smooth animation effects
-🔹 Mobile-friendly design
-🔹 Interactive gallery experience
-
----
-
 ### 🛒 E-Commerce Website
 
 A full-stack MERN e-commerce platform with authentication, cart management, admin dashboard, and complete order workflow functionality.
@@ -270,23 +206,87 @@ Flutter • Firebase • ESP8266 • ESP32 • Arduino • Sensors • Relay •
 🔗 **Live Website:**  
 https://fir-42101.web.app/
 
+---
+
+
+### 🌦️ Weather Prediction Website
+
+A responsive weather forecasting web application built using Node.js and the OpenWeatherMap API to provide live weather updates and forecasts.
+
+⚙ Tech Stack
+Node.js • OpenWeatherMap API • HTML • CSS • JavaScript
+
+✨ Features
+🔹 Live weather forecasting and updates
+🔹 API integration using OpenWeatherMap
+🔹 Responsive mobile-first user interface
+🔹 Dynamic weather data rendering
+🔹 Clean and interactive UI design
+
+---
+
+### ✅ To-Do List App
+
+A cross-platform task management application developed using Flutter for efficient task organization and productivity management.
+
+⚙ Tech Stack
+Flutter • Dart
+
+✨ Features
+🔹 Task creation and management
+🔹 Task categorization support
+🔹 Reminder functionality
+🔹 Persistent local storage integration
+🔹 Responsive cross-platform design
+
+---
+
+### 🧮 Calculator App
+
+A modern calculator application built using Flutter with smooth animations and accurate mathematical operations following BODMAS rules.
+
+⚙ Tech Stack
+Flutter • Dart
+
+✨ Features
+🔹 Accurate BODMAS-based calculations
+🔹 Modern responsive UI
+🔹 Input validation handling
+🔹 Smooth animations and transitions
+🔹 User-friendly interface
+
+---
+
+### 🖼️ Automatic Image Gallery
+
+A responsive automatic image gallery website designed to provide smooth slideshow transitions and adaptive layouts.
+
+⚙ Tech Stack
+HTML • CSS • JavaScript
+
+✨ Features
+🔹 Automatic image slideshow transitions
+🔹 Responsive adaptive layout
+🔹 Smooth animation effects
+🔹 Mobile-friendly design
+🔹 Interactive gallery experience
 
 ---
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:000000&height=120&section=header&text=Git+Hub&fontSize=40&fontColor=00ffcc"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=velan1207&theme=tokyonight"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=VELAN-CSE&theme=tokyonight"/>
 
 <br>
 
- <a href="https://github.com/velan1207">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=velan1207&theme=radical" alt="VELAN's GitHub Contribution"/>
+ <a href="https://github.com/VELAN-CSE">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VELAN-CSE&theme=radical" alt="VELAN's GitHub Contribution"/>
   </a>
 <br>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=velan1207&custom_title=VELAN's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=00ffcc&line=00ffcc&point=00ffcc&area_color=FFFFFF&title_color=FFFFFF&area=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VELAN-CSE&custom_title=VELAN's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=00ffcc&line=00ffcc&point=00ffcc&area_color=FFFFFF&title_color=FFFFFF&area=true"/>
 </p>
 </p>
 
@@ -296,7 +296,7 @@ https://fir-42101.web.app/
 
 <p align="center">
 
-<img src="https://leetcard.jacoblin.cool/velan1234567890?theme=dark&font=baloo&ext=contest"/>
+<img src="https://leetcard.jacoblin.cool/velan1234567890?theme=dark&font=baloo&ext=contest](https://leetcard.jacoblin.cool/velan1234567890?theme=dark&font=baloo&ext=contest"/>
 
 </p>
 
@@ -318,12 +318,8 @@ srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribu
 </div>
 
 📧 **Email:**
-[MAIL:](mailto:velan12072007@gmail.com)
+[MAIL:](mailto:VELAN-CSE2007@gmail.com)
 
 💼 **LinkedIn:**
 [linkedin:
 ](https://www.linkedin.com/in/velan-m-cse/)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/THIGAMBARAN/THIGAMBARAN/output/snake-dark.svg" />
-</p>
