@@ -1,325 +1,130 @@
-<!-- CYBERPUNK BANNER -->
+<!-- ============================================================ --> <!-- VELAN M — GITHUB PROFILE :: SYSTEM INTERFACE --> <!-- Concept: Terminal / HUD Boot Sequence · Neon Glass --> <!-- ============================================================ --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=egg&color=0:000000,50:0f2027,100:00ffcc&height=220&section=header&text=SYSTEM.INIT()&fontSize=45&fontColor=00FFCC&animation=twinkling&fontAlignY=42"/> <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=20&pause=800&color=00FFCC&center=true&vCenter=true&width=820&lines=%3E+booting+profile_engine...;%3E+loading+identity%3A+VELAN_M;%3E+role%3A+AI_ML_ENGINEER+%7C+FULLSTACK_BUILDER;%3E+status%3A+ONLINE+%E2%80%94+SCANNING+FOR+OPPORTUNITIES;%3E+access+granted." alt="boot sequence"/> <br/> <img src="https://img.shields.io/badge/BUILD-STABLE-00ffcc?style=flat-square&labelColor=000000"/> <img src="https://img.shields.io/badge/UPTIME-2%2B_YEARS_CODING-00ffcc?style=flat-square&labelColor=000000"/> <img src="https://img.shields.io/badge/LOCATION-CHENNAI%2C_IN-00ffcc?style=flat-square&labelColor=000000"/> <img src="https://komarev.com/ghpvc/?username=VELAN-CSE&label=VISITORS&color=00ffcc&style=flat-square&labelColor=000000"/>
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00ffcc&height=260&section=header&text=VELAN%20M&fontSize=55&fontColor=00ffcc&animation=fadeIn"/>
-</p>
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=thigambaran&label=Profile%20Views&color=00ffcc&style=for-the-badge"/>
-</p>
-<h1 align="center">Hi 👋, I'm VELAN M</h1>
+<br/><br/>
 
+<a href="https://velan-m.vercel.app/"><img src="https://img.shields.io/badge/⟶_ENTER_PORTFOLIO-00ffcc?style=for-the-badge&labelColor=000000"/></a> <a href="mailto:velanm.cse2024@citchennai.net"><img src="https://img.shields.io/badge/⟶_OPEN_CHANNEL-00ffcc?style=for-the-badge&labelColor=000000"/></a> <a href="https://linkedin.com/in/velan-m-cse"><img src="https://img.shields.io/badge/⟶_LINKEDIN-00ffcc?style=for-the-badge&labelColor=000000"/></a>
+
+</div> <br/> <div align="center">
+
+ABOUT · STACK · TIMELINE · BUILDS · UNLOCKS · LIVE_FEED · CREDENTIALS · CONNECT
+
+</div>
+<br/>
+⚡ 01 — IDENTITY FILE
+<table width="100%"> <tr> <td width="60%" valign="top">
+
+I'm a Computer Science engineer who treats software like a systems problem — sensors, models, interfaces, and infrastructure all wired into one working thing. My work sits at the intersection of applied AI and full-stack engineering: I don't just train models or ship UIs, I connect them — hardware talking to APIs, APIs talking to intelligent layers, intelligent layers talking to people.
+
+Right now I'm based in Chennai, deep in coursework on systems and algorithms, while spending most of my actual build-time shipping projects that mix IoT, generative AI, and full-stack web/mobile.
+
+I think in prototypes. If an idea survives a weekend build, it usually survives a resume line too.
+
+</td> <td width="40%" valign="top">
+┌─ CORE.CONFIG ───────────┐
+│ institution : CIT       │
+│ track       : CSE       │
+│ gpa         : 8.55/10   │
+│ grad_year   : 2028      │
+│ mode        : building  │
+│ status      : open      │
+└──────────────────────────┘
+</td> </tr> </table> <br/>
+🧬 02 — NEURAL STACK
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00FFCC&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+%2F+ML+Engineer;580%2B+LeetCode+Problems;800%2B+Skillrack+Problems;Hackathon+Finalist;Building+Real+World+Projects" />
+<sub>LANGUAGES</sub><br/> <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js"/>
+
+<sub>WEB LAYER</sub><br/> <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,bootstrap"/>
+
+<sub>MOBILE LAYER</sub><br/> <img src="https://skillicons.dev/icons?i=flutter,dart"/>
+
+<sub>DATA + INFRA</sub><br/> <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,git,github,vscode"/>
+
+</div> <br/> <div align="center">
+Signal Strength	Domain
+▰▰▰▰▰▰▰▰▱▱	Data Structures & Algorithms
+▰▰▰▰▰▰▰▱▱▱	Full-Stack Web (MERN)
+▰▰▰▰▰▰▱▱▱▱	Mobile (Flutter / React Native)
+▰▰▰▰▰▰▱▱▱▱	Applied AI / Gemini API Integration
+▰▰▰▰▰▱▱▱▱▱	IoT & Embedded Systems (ESP32)
+▰▰▰▰▰▰▱▱▱▱	Databases & Systems Design
+</div> <br/>
+🛰️ 03 — MISSION TIMELINE
+
+<sub>A running log of where I've plugged in and what I built while there.</sub>
+
+<br/> <table width="100%"> <tr><th align="left">Phase</th><th align="left">Signal</th></tr> <tr><td><code>2026.05→06</code></td><td>🧠 <b>AI/ML Intern @ CODASOL, Chennai</b> — embedded inside real AI/ML pipelines: preprocessing, model training, evaluation. Left with sharper instincts for what actually breaks in production data.</td></tr> <tr><td><code>2025.11→12</code></td><td>🌐 <b>Full-Stack Intern @ University of Cape Town</b> — worked across the frontend-backend boundary, absorbing collaborative engineering workflows on an international team.</td></tr> <tr><td><code>2025.10→12</code></td><td>🔬 <b>AI-ML Intern @ AICTE-EduSkills</b> — built and evaluated ML models with Python, Pandas & Scikit-learn; iterated on feature engineering.</td></tr> <tr><td><code>2025.09</code></td><td>🚲 <b>Shipped: Urban Bike Rental Feedback App</b> — role-based feedback platform with an analytics dashboard for service insights.</td></tr> <tr><td><code>2025.11</code></td><td>🛒 <b>Shipped: Full-Stack MERN Commerce Platform</b> — JWT-secured, cart-to-checkout, live in production.</td></tr> <tr><td><code>2025.04→06</code></td><td>📱 <b>Android Dev Intern @ AICTE-EduSkills</b> — first deep dive into Flutter, state management, and version-controlled team workflows.</td></tr> <tr><td><code>2026.01</code></td><td>🤖 <b>Shipped: StudyPilot</b> — AI classroom co-pilot for lesson planning and multilingual content.</td></tr> <tr><td><code>2025.12→2026.03</code></td><td>🌱 <b>Shipped: Smart Irrigation System</b> — the flagship build. See below.</td></tr> </table> <br/>
+💾 04 — FEATURED BUILDS
+<br/> <div align="center">
+🌱 CROP STRESS DETECTION + SMART IRRIGATION
+
+<sub><b>flagship build</b> · Dec 2025 – Mar 2026</sub>
 
 </div>
 
----
+A field-deployable system that closes the loop between soil sensors and irrigation decisions. ESP32 nodes stream real-time soil moisture, temperature, and humidity into a Flutter app; the Gemini API interprets the readings and generates crop-stress diagnoses with irrigation recommendations — turning raw sensor noise into a decision a farmer can act on in seconds.
 
-<!-- MATRIX ANIMATION -->
+Flutter Dart ESP32 IoT Sensors Python Firebase Gemini API
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg" width="900">
-</p>
+<br/> <table width="100%"> <tr> <td width="33%" valign="top">
 
----
-<p align="center">
+🤖 StudyPilot <br/><sub>Jan 2026</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:000000&height=120&section=header&text=About%20Me&fontSize=35&fontColor=00ffcc"/>
+An AI co-pilot for teachers — generates lesson plans and multilingual content, and handles smart scheduling through a conversational layer built on the Gemini API.
 
-<table align="center">
-<tr>
-<td align="center">
+React TypeScript Tailwind Firebase Gemini API
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00FFCC&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+%2F+ML+Engineer;580%2B+LeetCode+Problems;800%2B+Skillrack+Problems;Hackathon+Finalist;Building+Real+World+Projects"/>
+</td> <td width="33%" valign="top">
 
-</td>
-</tr>
-</table>
-</p>
+🛒 Commerce Platform <br/><sub>Nov 2025</sub>
 
-🎓 **B.E Computer Science Engineering**
-🏫 **Chennai Institute of Technology**
+Full-loop MERN storefront — auth, catalog, cart, and order pipeline, wired with JWT and REST from the ground up.
 
-💻 Passionate about
+MongoDB Express React Node.js
 
-• Full Stack Development
-• Artificial Intelligence
-• Competitive Programming
+Live →
 
-🔥 **Achievements**
+</td> <td width="33%" valign="top">
 
-* 🧠 600+ LeetCode Problems
-* 🧠 800+ Skillrack Problems
-* 🏆 VibeCode 2025 Finalist
-* 🏆 CodeMatrix 2025 Finalist
-* 🚀 Build with Gemini Qualifier
+🚲 Fleet Feedback App <br/><sub>Sep 2025</sub>
 
----
+Feedback intelligence layer for bike-share fleets — role-based access plus a dashboard that turns raw reviews into service signals.
 
-<!-- AI ANIMATION -->
+React Node.js Firebase
 
-<p align="center">
-<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="650"/>
-</p>
+Live →
 
----
+</td> </tr> </table> <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:0f2027&height=120&section=header&text=Tech%20Stack&fontSize=35&fontColor=00ffcc"/>
+Show Image
 
-### 💻 Languages
+</div> <br/>
+🏆 05 — ACHIEVEMENT UNLOCKS
+<div align="center"> <img src="https://img.shields.io/badge/🥇_TOP_5_FINALIST-Rajasthan_DigiFest_Hackathon-00ffcc?style=for-the-badge&labelColor=000000"/> <br/><br/> <img src="https://img.shields.io/badge/🧠_600%2B_PROBLEMS-LeetCode-00ffcc?style=for-the-badge&labelColor=000000"/> <img src="https://img.shields.io/badge/🔥_1000%2B_PROBLEMS-CodeChef-00ffcc?style=for-the-badge&labelColor=000000"/> <br/><br/> <img src="https://img.shields.io/badge/🎖️_ELITE_%2B_SILVER-NPTEL_IoT_(82%25)-00ffcc?style=for-the-badge&labelColor=000000"/> <img src="https://img.shields.io/badge/🚀_4x_COMPLETED-Internships-00ffcc?style=for-the-badge&labelColor=000000"/> </div> <br/>
+📡 06 — LIVE FEED
+<div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=VELAN-CSE&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00ffcc&icon_color=00ffcc&text_color=c9d1d9" height="165"/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=VELAN-CSE&theme=tokyonight&hide_border=true&background=0D1117&stroke=00ffcc&ring=00ffcc&fire=00ffcc&currStreakLabel=00ffcc" height="165"/> <img src="https://github-readme-activity-graph.vercel.app/graph?username=VELAN-CSE&custom_title=Signal%20Activity&bg_color=0D1117&color=00ffcc&line=00ffcc&point=ffffff&area=true&hide_border=true" width="90%"/> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg"> <img alt="contribution snake" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg"> </picture>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js"/>
-</p>
+<br/><br/>
 
-### 🌐 Web Development
+<img src="https://leetcard.jacoblin.cool/velan1234567890?theme=dark&font=baloo&ext=contest" width="480"/> </div>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,nodejs,express"/>
-</p>
+⚠️ Widgets above resolve against the GitHub username VELAN-CSE and a placeholder LeetCode handle — confirm both match your real accounts before publishing. The snake graphic needs the platane/snk GitHub Action running in this repo to populate.
 
-### 🗄 Databases
+<br/>
+🔐 07 — CREDENTIALS LOG
+<div align="center"> <table> <tr><td>📘</td><td><b>NPTEL</b></td><td>Introduction to IoT · Data Analytics using Python</td></tr> <tr><td>🍃</td><td><b>MongoDB University</b></td><td>MongoDB Basics</td></tr> <tr><td>💻</td><td><b>HackerRank</b></td><td>SQL (Basic) · Problem Solving (Basic)</td></tr> <tr><td>🌐</td><td><b>Cisco Networking Academy</b></td><td>CCNA · IoT · Modern AI</td></tr> <tr><td>☕</td><td><b>LinkedIn Learning</b></td><td>C++ · Advanced Java</td></tr> </table> </div> <br/>
+📶 08 — OPEN CHANNELS
+<div align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=900&color=00FFCC&center=true&vCenter=true&width=650&lines=%3E+status%3A+listening...;%3E+response_time%3A+%3C24h;%3E+reason%3A+open+to+internships+%26+collabs" alt="contact typing"/> <br/>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,firebase,mongodb"/>
-</p>
+<a href="mailto:velanm.cse2024@citchennai.net"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00ffcc"/></a> <a href="tel:9361522662"><img src="https://img.shields.io/badge/PHONE-000000?style=for-the-badge&logo=phone&logoColor=00ffcc"/></a> <a href="https://linkedin.com/in/velan-m-cse"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00ffcc"/></a> <a href="https://github.com/velan-cse"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00ffcc"/></a> <a href="https://velan-m.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=00ffcc"/></a>
 
-### 🧠 AI / ML
+<br/><br/>
 
-Pandas • NumPy • Scikit-Learn • Matplotlib
-
----
-
-<!-- DEVELOPER CODING ANIMATION -->
-
-<p align="center">
-<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="650"/>
-</p>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:000000&height=120&section=header&text=Internships&fontSize=35&fontColor=00ffcc"/>
-
-### 🌐 Android App Development Intern — AICTE-EduSkills
-
-🚀 Contributed to building modern Android App applications as a **Android App Development Intern**.
-
-🔹 Designed **responsive and interactive pages**  
-🔹 Integrated **RESTful APIs** for dynamic functionality  
-🔹 Followed **real-world development workflows and best practices**  
-🔹 Improved **UI performance and user experience**
-
----
-
-### 🤖 Machine Learning Intern — AICTE-EduSkills
-
-🧠 Worked on **Machine Learning models and data-driven solutions**.
-
-🔹 Implemented **ML algorithms using Python**  
-🔹 Performed **data preprocessing and feature engineering**  
-🔹 Trained models for **prediction and analysis**  
-🔹 Applied **data visualization and evaluation techniques**
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:0f2027&height=120&section=header&text=Projects&fontSize=35&fontColor=00ffcc"/>
-</p
-<p align="center">
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00FFCC&center=true&vCenter=true&width=700&lines=Building+Real+World+Projects;AI+Applications;Full+Stack+Platforms;Creative+Developer"/>
+📍 Chennai, Tamil Nadu, India  ·  🟢 Open for internships & collaborative builds
 
 </div>
-</p>
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=egg&color=0:00ffcc,50:0f2027,100:000000&height=140&section=footer"/>
 
----
-
-### 🛒 E-Commerce Website
-
-A full-stack MERN e-commerce platform with authentication, cart management, admin dashboard, and complete order workflow functionality.
-
-⚙ Tech Stack
-MongoDB • Express.js • React.js • Node.js
-
-✨ Features
-🔹 User authentication using JWT
-🔹 Shopping cart and order management
-🔹 Admin dashboard functionality
-🔹 Backend optimization and API integration
-🔹 Responsive full-stack architecture
-🔗 **Live Website:**  
-https://velancart.vercel.app/
-
----
-
-### 🚲 Urban Bike Rental Feedback (PedalPulse)
-
-A web-based feedback analysis platform designed to collect and analyze urban bike rental user experiences for data-driven improvements.
-
-⚙ Tech Stack
-React.js • Node.js • Firebase
-
-✨ Features
-🔹 User feedback collection system
-🔹 Real-time Firebase integration
-🔹 Data-driven analytics support
-🔹 Responsive web interface
-🔹 Backend integration and management
-🔗 **Live Website:**  
-https://feedback-3c429.web.app/
-
----
-
-### 🤖 StudyPilot
-
-An AI-powered educational assistant platform designed to help teachers automate lesson planning, generate study materials, and analyze student performance.
-
-⚙ Tech Stack
-React.js • TypeScript • Tailwind CSS • Google Gemini API • Firebase
-
-✨ Features
-🔹 AI-powered lesson planning
-🔹 Study material generation
-🔹 Student performance analysis
-🔹 Gemini API integration for AI features
-🔹 Modern responsive dashboard UI
-🔗 **Live Website:**  
-https://studypilot-3f762.web.app/
-
----
-
-### 🌱 Crop Stress Detection with Smart Irrigation
-
-An IoT-based smart agriculture system developed for real-time crop monitoring and automated irrigation management.
-
-⚙ Tech Stack
-Flutter • Firebase • ESP8266 • ESP32 • Arduino • Sensors • Relay • Wi-Fi • IoT Automation
-
-✨ Features
-🔹 Real-time soil moisture monitoring
-🔹 Temperature and humidity tracking
-🔹 Automated smart irrigation system
-🔹 Firebase cloud integration
-🔹 24×7 remote crop monitoring
-🔹 IoT-enabled sensor automation
-🔗 **Live Website:**  
-https://fir-42101.web.app/
-
----
-
-
-### 🌦️ Weather Prediction Website
-
-A responsive weather forecasting web application built using Node.js and the OpenWeatherMap API to provide live weather updates and forecasts.
-
-⚙ Tech Stack
-Node.js • OpenWeatherMap API • HTML • CSS • JavaScript
-
-✨ Features
-🔹 Live weather forecasting and updates
-🔹 API integration using OpenWeatherMap
-🔹 Responsive mobile-first user interface
-🔹 Dynamic weather data rendering
-🔹 Clean and interactive UI design
-
----
-
-### ✅ To-Do List App
-
-A cross-platform task management application developed using Flutter for efficient task organization and productivity management.
-
-⚙ Tech Stack
-Flutter • Dart
-
-✨ Features
-🔹 Task creation and management
-🔹 Task categorization support
-🔹 Reminder functionality
-🔹 Persistent local storage integration
-🔹 Responsive cross-platform design
-
----
-
-### 🧮 Calculator App
-
-A modern calculator application built using Flutter with smooth animations and accurate mathematical operations following BODMAS rules.
-
-⚙ Tech Stack
-Flutter • Dart
-
-✨ Features
-🔹 Accurate BODMAS-based calculations
-🔹 Modern responsive UI
-🔹 Input validation handling
-🔹 Smooth animations and transitions
-🔹 User-friendly interface
-
----
-
-### 🖼️ Automatic Image Gallery
-
-A responsive automatic image gallery website designed to provide smooth slideshow transitions and adaptive layouts.
-
-⚙ Tech Stack
-HTML • CSS • JavaScript
-
-✨ Features
-🔹 Automatic image slideshow transitions
-🔹 Responsive adaptive layout
-🔹 Smooth animation effects
-🔹 Mobile-friendly design
-🔹 Interactive gallery experience
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:000000&height=120&section=header&text=Git+Hub&fontSize=40&fontColor=00ffcc"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=VELAN-CSE&theme=tokyonight"/>
-
-<br>
-
- <a href="https://github.com/VELAN-CSE">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VELAN-CSE&theme=radical" alt="VELAN's GitHub Contribution"/>
-  </a>
-<br>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VELAN-CSE&custom_title=VELAN's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=00ffcc&line=00ffcc&point=00ffcc&area_color=FFFFFF&title_color=FFFFFF&area=true"/>
-</p>
-</p>
-
----
-
-# 🚀 LeetCode Stats
-
-<p align="center">
-
-<img src="https://leetcard.jacoblin.cool/velan1234567890?theme=dark&font=baloo&ext=contest](https://leetcard.jacoblin.cool/velan1234567890?theme=dark&font=baloo&ext=contest"/>
-
-</p>
-
----
-
-<picture>
-
-<source media="(prefers-color-scheme: dark)" 
-srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-
-</picture>
-
-# 📬 Contact
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00FFCC&center=true&vCenter=true&width=650&lines=Let's+Build+Something+Amazing;Open+For+Collaboration;Connect+With+Me"/>
+<sub>connection closed — thanks for reading the source.</sub>
 
 </div>
-
-📧 **Email:**
-[MAIL:](mailto:VELAN-CSE2007@gmail.com)
-
-💼 **LinkedIn:**
-[linkedin:
-](https://www.linkedin.com/in/velan-m-cse/)
